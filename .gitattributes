@@ -1,5 +1,5 @@
-*.pdf -text
-*.png -text
+*.pdf binary
+*.png binary
 *.html text eol=lf
 *.css text eol=lf
 *.md text eol=lf
