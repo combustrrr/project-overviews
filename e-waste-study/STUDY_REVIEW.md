@@ -18,4 +18,4 @@ Privacy: no raw workbook, exact timestamps, demographic combinations or free-tex
 
 Credit: the original dataset remains attributed to its named Kaggle publisher. This review adds aggregate recounts, interpretation limits and corrections; it does not claim the dataset was created by a library or another study. No third-party questionnaire paper or study-report bibliography was supplied, so none is invented. Source software dependencies in other projects retain their own credits.
 
-Dates: preserve the existing August?September 2025 academic project period; Kaggle's October 2025 publication/update date is separate. No peer-reviewed paper publication or causal/statistically significant effect is claimed.
+Dates: preserve the existing August-September 2025 academic project period; Kaggle's October 2025 publication/update date is separate. No peer-reviewed paper publication or causal/statistically significant effect is claimed.
