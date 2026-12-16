@@ -16,3 +16,9 @@ Public summaries and functional QR cards for LinkedIn visitors. Application sour
 - [BreakReminderApp](https://combustrrr.github.io/project-overviews/break-reminder/)
 
 No private code, unpublished paper, credentials, image dataset or claimant records are included.
+
+- [FoodLens v2](https://combustrrr.github.io/project-overviews/foodlens-v2/)
+- [Local RAG Question Answering](https://combustrrr.github.io/project-overviews/local-rag-qa/)
+- [ROBODAV Rover Simulation](https://combustrrr.github.io/project-overviews/robodav/)
+- [RetailPulse Analytics Prototype](https://combustrrr.github.io/project-overviews/retailpulse/)
+- [Polarimetric SAR Coursework](https://combustrrr.github.io/project-overviews/polarimetric-sar/)
