@@ -10,5 +10,9 @@ Public summaries and functional QR cards for LinkedIn visitors. Application sour
 - [AutoMind](https://combustrrr.github.io/project-overviews/automind/)
 - [NAMASTE-FHIR Demo](https://combustrrr.github.io/project-overviews/namaste-fhir/)
 - [PUMA 560 Educational Simulator](https://combustrrr.github.io/project-overviews/puma-560/)
+- [Genre-Based File Organizer](https://combustrrr.github.io/project-overviews/genre-organizer/)
+- [Parking Allocation Simulator](https://combustrrr.github.io/project-overviews/parking-simulator/)
+- [E-Waste Awareness Study](https://combustrrr.github.io/project-overviews/e-waste-study/)
+- [BreakReminderApp](https://combustrrr.github.io/project-overviews/break-reminder/)
 
 No private code, unpublished paper, credentials, image dataset or claimant records are included.
